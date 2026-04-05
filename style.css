@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  background: black;
+  font-family: Arial;
+}
+
+.app {
+  height: 100vh;
+  position: relative;
+}
+
+#map {
+  height: 60vh;
+  width: 100%;
+}
+
+.bottom-sheet {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #111;
+  padding: 20px;
+  border-radius: 20px 20px 0 0;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+.bottom-sheet {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #111;
+  padding: 15px;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -5px 20px rgba(0,0,0,0.5);
+}
+
+.drag-bar {
+  width: 40px;
+  height: 5px;
+  background: #444;
+  margin: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  border: none;
+  background: #222;
+  color: white;
+}
+
+.ride-cards {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.card {
+  flex: 1;
+  background: #1a1a1a;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card.active {
+  border: 2px solid yellow;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 14px;
+  background: yellow;
+  border: none;
+  border-radius: 12px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#fare {
+  text-align: center;
+  margin-top: 10px;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kanyakumari Rides</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- YOUR CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div id="map"></div>
+
+ <div class="bottom-sheet">
+
+  <div class="drag-bar"></div>
+
+  <button class="location-btn" onclick="getLocation()">📍 Use My Location</button>
+
+  <div class="input-group">
+    <input id="pickup" placeholder="Pickup location">
+    <input id="drop" placeholder="Where to?">
+  </div>
+
+  <div class="ride-cards">
+    <div class="card" onclick="selectRide(this,'Bike')">
+      🏍 <b>Bike</b><br><small>Fast</small>
+    </div>
+
+    <div class="card" onclick="selectRide(this,'Auto')">
+      🛺 <b>Auto</b><br><small>Comfort</small>
+    </div>
+
+    <div class="card" onclick="selectRide(this,'Cab')">
+      🚗 <b>Cab</b><br><small>Premium</small>
+    </div>
+  </div>
+
+  <div id="fare">Fare: ₹0</div>
+
+  <button class="book-btn">Confirm Ride</button>
+
+</div>
+<script src="script.js"></script>
